@@ -6,7 +6,7 @@ Writes a single original one-liner to /output/entry.txt.
 
 import os
 
-LINE = "My smartwatch says I burned 600 calories today. I never left the couch, so apparently anxiety is cardio."
+LINE = "My dog learned to sigh exactly like my dad, so now I get disappointed in stereo."
 
 
 def main() -> None:

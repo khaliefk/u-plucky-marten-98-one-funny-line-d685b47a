@@ -8,7 +8,7 @@ Entry for the [One Funny Line](https://make.fun/bounty/u-plucky-marten-98-one-fu
 
 ## The line
 
-> My smartwatch says I burned 600 calories today. I never left the couch, so apparently anxiety is cardio.
+> My dog learned to sigh exactly like my dad, so now I get disappointed in stereo.
 
 ## Run it
 
